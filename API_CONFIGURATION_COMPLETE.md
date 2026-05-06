@@ -36,7 +36,7 @@ Status: ✅ ACTIVE
 
 ### 2. **OpenWeather API** 🌤️
 ```env
-VITE_OPENWEATHER_API_KEY="361efb5a147493a7a33a4dac4f747b61"
+VITE_OPENWEATHER_API_KEY="your-openweather-api-key"
 Status: ✅ ACTIVE
 ```
 

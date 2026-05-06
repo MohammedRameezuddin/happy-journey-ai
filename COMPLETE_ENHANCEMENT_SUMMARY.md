@@ -262,16 +262,16 @@ Price Per Night × (Days - 1)
 
 ### Frontend (.env)
 ```env
-VITE_GEMINI_API_KEY=AIzaSyBPF2SoWdIB6L1Zgncm1pO2bn_wpkJm45U
+VITE_GEMINI_API_KEY=your-gemini-api-key
 VITE_AI_PROVIDER=gemini
-VITE_OPENWEATHER_API_KEY=361efb5a147493a7a33a4dac4f747b61
+VITE_OPENWEATHER_API_KEY=your-openweather-api-key
 VITE_HUGGINGFACE_API_KEY=your-key-here (optional)
 ```
 
 ### Backend (backend/.env)
 ```env
 PORT=5000
-GEMINI_API_KEY=AIzaSyBPF2SoWdIB6L1Zgncm1pO2bn_wpkJm45U
+GEMINI_API_KEY=your-gemini-api-key
 GEMINI_MODEL=gemini-pro
 AI_PROVIDER=gemini
 ```
